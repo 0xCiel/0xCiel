@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=0xCiel&theme=aura" alt="GitHub Trophy"/>
+    <img src="https://trophy.benkou.dev/?username=0xCiel&theme=aura" alt="GitHub Trophy"/>
   </a>
 </p>
 
