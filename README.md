@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://trophy.ryglcloud.net/?username=0xciel&theme=aura" alt="GitHub Trophy"/>
+    <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=0xCiel&theme=aura" alt="GitHub Trophy"/>
   </a>
 </p>
 
